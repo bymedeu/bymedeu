@@ -7,23 +7,23 @@
       <rect x="0" y="0" width="920" height="8" fill="white" rx="5" />
     </mask>
     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da" />
-    <rect mask="url(#languages-bar)" x="0" y="0" width="798.3873348177484" height="8" fill="#f34b7d" />
-    <rect mask="url(#languages-bar)" x="798.3873348177484" y="0" width="43.059081173478376" height="8" fill="#555555" />
-    <rect mask="url(#languages-bar)" x="841.4464159912268" y="0" width="27.27755679014951" height="8" fill="#3572A5" />
-    <rect mask="url(#languages-bar)" x="868.7239727813762" y="0" width="19.20337124518238" height="8" fill="#f1e05a" />
-    <rect mask="url(#languages-bar)" x="887.9273440265587" y="0" width="11.420873899962087" height="8" fill="#7355dd" />
-    <rect mask="url(#languages-bar)" x="899.3482179265208" y="0" width="9.564919626224402" height="8" fill="#b07219" />
-    <rect mask="url(#languages-bar)" x="908.9131375527452" y="0" width="6.814958640832348" height="8" fill="#89e051" />
-    <rect mask="url(#languages-bar)" x="915.7280961935775" y="0" width="4.271903806422425" height="8" fill="#DA3434" />
+    <rect mask="url(#languages-bar)" x="0" y="0" width="798.5819252077384" height="8" fill="#f34b7d" />
+    <rect mask="url(#languages-bar)" x="798.5819252077384" y="0" width="42.98242230851698" height="8" fill="#555555" />
+    <rect mask="url(#languages-bar)" x="841.5643475162553" y="0" width="27.228994059931743" height="8" fill="#3572A5" />
+    <rect mask="url(#languages-bar)" x="868.7933415761871" y="0" width="19.16918313426666" height="8" fill="#f1e05a" />
+    <rect mask="url(#languages-bar)" x="887.9625247104537" y="0" width="11.400541110543964" height="8" fill="#7355dd" />
+    <rect mask="url(#languages-bar)" x="899.3630658209977" y="0" width="9.547891025938222" height="8" fill="#b07219" />
+    <rect mask="url(#languages-bar)" x="908.910956846936" y="0" width="6.802825846078547" height="8" fill="#89e051" />
+    <rect mask="url(#languages-bar)" x="915.7137826930145" y="0" width="4.286217306985468" height="8" fill="#DA3434" />
   </svg>
   <circle cx="13" cy="57" r="5" fill="#f34b7d" />
-  <text x="26" y="62">C++ 86.78%</text>
+  <text x="26" y="62">C++ 86.8%</text>
   <circle cx="243" cy="57" r="5" fill="#555555" />
-  <text x="256" y="62">C 4.68%</text>
+  <text x="256" y="62">C 4.67%</text>
   <circle cx="473" cy="57" r="5" fill="#3572A5" />
   <text x="486" y="62">Python 2.96%</text>
   <circle cx="703" cy="57" r="5" fill="#f1e05a" />
-  <text x="716" y="62">JavaScript 2.09%</text>
+  <text x="716" y="62">JavaScript 2.08%</text>
   <circle cx="13" cy="81" r="5" fill="#7355dd" />
   <text x="26" y="86">C# 1.24%</text>
   <circle cx="243" cy="81" r="5" fill="#b07219" />
@@ -31,5 +31,5 @@
   <circle cx="473" cy="81" r="5" fill="#89e051" />
   <text x="486" y="86">Shell 0.74%</text>
   <circle cx="703" cy="81" r="5" fill="#DA3434" />
-  <text x="716" y="86">CMake 0.46%</text>
+  <text x="716" y="86">CMake 0.47%</text>
 </svg>
